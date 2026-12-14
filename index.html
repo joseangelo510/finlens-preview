@@ -1,0 +1,855 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Finlens | Add more clients without adding headcount</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="claude:search" content="A homepage design preview for Finlens, accounting automation software for firms that work in QuickBooks. Scroll through a hero with a product demo video, a pinned five-step How it works walkthrough, a feature accordion with product screenshots, an ROI calculator with sliders, integrations, security, articles and an FAQ. Light editorial layout with serif headlines, hairline grid lines, black stepped blocks and one dark section. Also a landing page, marketing site or website mockup.">
+<meta name="description" content="Finlens automates the manual work your team still does by hand. Stripe RevRec, onboarding, prepaid schedules, categorization. All synced back to QuickBooks.">
+<meta name="theme-color" content="#FBFCFF">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,300;6..72,400&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 41 41'%3E%3Crect fill='%230556E3' width='40.1' height='40.1' x='.45' y='.45' rx='20.05'/%3E%3Cg transform='translate(.45 -.5)' fill='%23fff'%3E%3Cpath d='M32.26 14.01H12.08a.65.65 0 0 0-.6.41l-1.76 4.59a.65.65 0 0 0 .6.88h19.9c.25 0 .48-.15.59-.38l2.05-4.59a.65.65 0 0 0-.6-.91Z'/%3E%3Cpath d='m17.16 27.75-.65 1.98a.65.65 0 0 1-.61.45h-4.45a.65.65 0 0 1-.61-.87l2.71-7.51a.65.65 0 0 1 .6-.43h11.5c.44 0 .75.43.62.84l-1.47 4.65a.65.65 0 0 1-.62.45h-6.4a.65.65 0 0 0-.62.44Z'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<svg class="sprite" aria-hidden="true" width="0" height="0" style="position:absolute">
+  <symbol id="i-mark" viewBox="0 0 41 41"><rect fill="#0556E3" width="40.1" height="40.1" x=".45" y=".45" rx="20.05"/><g transform="translate(.45 -.5)" fill="#fff"><path d="M32.2612 14.0078H12.0786C11.8105 14.0078 11.5703 14.1732 11.4746 14.4236L9.72217 19.008C9.56033 19.4313 9.87296 19.8855 10.3262 19.8855H30.2116C30.4666 19.8855 30.6978 19.7356 30.8019 19.5028L32.8516 14.9184C33.0428 14.4907 32.7298 14.0078 32.2612 14.0078Z"/><path d="M17.1645 27.7538L16.5141 29.7329C16.4268 29.9983 16.1791 30.1777 15.8997 30.1777H11.4503C11.0024 30.1777 10.6902 29.7334 10.8418 29.312L13.5459 21.7988C13.6383 21.5422 13.8817 21.3711 14.1544 21.3711H25.6547C26.0922 21.3711 26.4035 21.7965 26.271 22.2135L24.7961 26.8581C24.7108 27.1266 24.4615 27.309 24.1797 27.309H17.7789C17.4995 27.309 17.2518 27.4884 17.1645 27.7538Z"/></g></symbol>
+  <symbol id="i-mark-solid" viewBox="0 0 41 41"><path fill="currentColor" fill-rule="evenodd" d="M20.5.45a20.05 20.05 0 1 1 0 40.1 20.05 20.05 0 0 1 0-40.1Zm12.21 13.06H12.53a.65.65 0 0 0-.6.41l-1.76 4.59a.65.65 0 0 0 .61.88h19.88c.26 0 .49-.15.6-.38l2.04-4.59a.65.65 0 0 0-.59-.91ZM17.61 27.25a.65.65 0 0 1 .62-.44h6.4c.28 0 .53-.18.62-.45l1.47-4.65a.65.65 0 0 0-.62-.84H14.6a.65.65 0 0 0-.6.43l-2.71 7.51a.65.65 0 0 0 .61.87h4.45c.28 0 .53-.18.61-.45l.65-1.98Z"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 16 12"><path class="a-line" d="M1 6h12" fill="none" stroke="currentColor" stroke-width="1.6"/><path class="a-head" d="M9 1.5 13.5 6 9 10.5" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+  <symbol id="i-caret" viewBox="0 0 8 5"><path d="M0 0h8L4 5z" fill="currentColor"/></symbol>
+  <symbol id="i-bullet" viewBox="0 0 12 11"><path d="M1 1h5v2h2v2h2v1H8v2H6v2H1z" fill="none" stroke="currentColor" stroke-width="1.5" shape-rendering="crispEdges"/></symbol>
+  <symbol id="i-bullet-fill" viewBox="0 0 12 11"><path d="M1 1h5v2h2v2h2v1H8v2H6v2H1z" fill="currentColor" stroke="currentColor" stroke-width="1.5" shape-rendering="crispEdges"/><path d="M3 4h2v3H3z" fill="#0C0E13"/></symbol>
+  <symbol id="i-play" viewBox="0 0 12 12"><path d="M2 1l9 5-9 5z" fill="currentColor"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 12 12"><path d="M2 1h3v10H2zM7 1h3v10H7z" fill="currentColor"/></symbol>
+  <symbol id="g-plus" viewBox="0 0 24 24"><path d="M10.5 3h3v7.5H21v3h-7.5V21h-3v-7.5H3v-3h7.5z" fill="currentColor"/></symbol>
+  <symbol id="g-stack" viewBox="0 0 24 24"><path d="M3 4.5h18V8H3zM6 10.25h12v3.5H6zM9 16h6v3.5H9z" fill="currentColor"/></symbol>
+  <symbol id="g-bars" viewBox="0 0 24 24"><path d="M4 11h4v9H4zM10 4h4v16h-4zM16 8h4v12h-4z" fill="currentColor"/></symbol>
+  <symbol id="g-ring" viewBox="0 0 24 24"><path fill="currentColor" fill-rule="evenodd" d="M7 3h10a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V7a4 4 0 0 1 4-4Zm2 6v6h6V9Z"/></symbol>
+  <symbol id="g-swap" viewBox="0 0 24 24"><path d="M3 6.5h12V3l6 5-6 5V9.5H3zM21 17.5H9V21l-6-5 6-5v3.5h12z" fill="currentColor"/></symbol>
+  <symbol id="g-check" viewBox="0 0 24 24"><path d="m3 12.5 3-3 4 4 8-8 3 3-11 11z" fill="currentColor"/></symbol>
+  <symbol id="g-doc" viewBox="0 0 24 24"><path fill="currentColor" fill-rule="evenodd" d="M5 2h10l4 4v16H5Zm3 8v2.5h8V10Zm0 5v2.5h8V15Z"/></symbol>
+  <symbol id="g-tag" viewBox="0 0 24 24"><path fill="currentColor" fill-rule="evenodd" d="M3 3h9l9 9-9 9-9-9Zm5 3.25a1.75 1.75 0 1 0 0 3.5 1.75 1.75 0 0 0 0-3.5Z"/></symbol>
+  <symbol id="g-cal" viewBox="0 0 24 24"><path fill="currentColor" fill-rule="evenodd" d="M6 2h3v2h6V2h3v2h3v17H3V4h3Zm-.5 7.5v9h13v-9Z"/><path d="M8 12h3v3H8zM13 12h3v3h-3z" fill="currentColor"/></symbol>
+  <symbol id="g-eye" viewBox="0 0 24 24"><path fill="currentColor" fill-rule="evenodd" d="M12 5c5 0 8.5 3.5 10 7-1.5 3.5-5 7-10 7S3.5 15.5 2 12c1.5-3.5 5-7 10-7Zm0 3.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7Z"/></symbol>
+  <symbol id="g-lock" viewBox="0 0 24 24"><path fill="currentColor" fill-rule="evenodd" d="M7 10V7a5 5 0 0 1 10 0v3h3v12H4V10Zm3 0h4V7a2 2 0 1 0-4 0Z"/></symbol>
+  <symbol id="g-shield" viewBox="0 0 24 24"><path d="m12 2 9 3.5V12c0 5-3.8 8.7-9 10-5.2-1.300-9-5-9-10V5.500z" fill="currentColor"/></symbol>
+  <symbol id="g-link" viewBox="0 0 24 24"><path fill="currentColor" fill-rule="evenodd" d="M1 7h10v10H1Zm3 3v4h4v-4Zm9-3h10v10H13Zm3 3v4h4v-4Z"/><path d="M7 10.75h10v2.5H7z" fill="currentColor"/></symbol>
+  <symbol id="g-list" viewBox="0 0 24 24"><path d="M3 4h4v4H3zM9 4.500h12v3H9zM3 10h4v4H3zM9 10.500h12v3H9zM3 16h4v4H3zM9 16.500h12v3H9z" fill="currentColor"/></symbol>
+  <symbol id="g-vault" viewBox="0 0 24 24"><path fill="currentColor" fill-rule="evenodd" d="M3 3h18v18H3Zm4 4v10h10V7Zm3 3h4v4h-4Z"/></symbol>
+  <symbol id="g-spark" viewBox="0 0 24 24"><path d="m12 2 2.200 7.800L22 12l-7.800 2.200L12 22l-2.200-7.800L2 12l7.800-2.200z" fill="currentColor"/></symbol>
+  <symbol id="g-quote" viewBox="0 0 40 36"><path d="M0 36V16L8 0h10l-6 14h6v22zM22 36V16l8-16h10l-6 14h6v22z" fill="currentColor"/></symbol>
+</svg>
+
+<header class="site-header" id="top">
+  <div class="nav-bar">
+    <a class="logo" href="#top" aria-label="Finlens home"><svg class="logo-mark" aria-hidden="true"><use href="#i-mark"/></svg><span>Finlens</span></a>
+
+    <nav class="main-nav" aria-label="Main">
+      <ul>
+        <li class="has-dd has-dd--mega">
+          <button class="dd-label" type="button" aria-expanded="false" aria-controls="dd-platform">Platform<svg class="caret" aria-hidden="true"><use href="#i-caret"/></svg></button>
+          <div class="dd dd--mega" id="dd-platform">
+            <ul class="dd-grid">
+              <li><a href="#platform" data-feature="0"><i class="tile"><svg aria-hidden="true"><use href="#g-tag"/></svg></i><span><b>Categorize</b><small>AI categorizes every transaction automatically</small></span></a></li>
+              <li><a href="#platform" data-feature="1"><i class="tile"><svg aria-hidden="true"><use href="#g-doc"/></svg></i><span><b>Extract</b><small>Bills, invoices &amp; receipts, extracted automatically</small></span></a></li>
+              <li><a href="#platform" data-feature="2"><i class="tile"><svg aria-hidden="true"><use href="#g-eye"/></svg></i><span><b>Review</b><small>Your team reviews. AI does the heavy lifting.</small></span></a></li>
+              <li><a href="#platform" data-feature="3"><i class="tile"><svg aria-hidden="true"><use href="#g-stack"/></svg></i><span><b>Accrue</b><small>Accruals and journal entries, drafted automatically</small></span></a></li>
+              <li><a href="#platform" data-feature="4"><i class="tile"><svg aria-hidden="true"><use href="#g-swap"/></svg></i><span><b>Reconcile</b><small>Reconciliation done before you even open QBO</small></span></a></li>
+              <li><a href="#platform" data-feature="5"><i class="tile"><svg aria-hidden="true"><use href="#g-check"/></svg></i><span><b>Close</b><small>Track every task. Close with confidence.</small></span></a></li>
+            </ul>
+          </div>
+        </li>
+        <li class="has-dd">
+          <button class="dd-label" type="button" aria-expanded="false" aria-controls="dd-solutions">Solutions<svg class="caret" aria-hidden="true"><use href="#i-caret"/></svg></button>
+          <div class="dd dd--cols" id="dd-solutions">
+            <div class="dd-col">
+              <p class="dd-head">By Team</p>
+              <a href="https://www.finlens.app/accountants">For Accountants</a>
+              <a href="https://www.finlens.app/founders">For Founders</a>
+              <a href="https://www.finlens.app/uses">Use cases</a>
+            </div>
+            <div class="dd-col">
+              <p class="dd-head">By Workflow</p>
+              <a href="https://www.finlens.app/features/stripe-revenue-recognition">Stripe Revenue Recognition</a>
+              <a href="https://www.finlens.app/features/prepaid-expense-automation">Prepaid Expense Automation</a>
+              <a href="https://www.finlens.app/features/deferred-revenue-automation">Deferred Revenue Automation</a>
+              <a href="https://www.finlens.app/features/fixed-asset-depreciation">Fixed Asset Depreciation</a>
+              <a href="https://www.finlens.app/features/multi-entity-consolidation">Multi Entity Consolidation</a>
+            </div>
+          </div>
+        </li>
+        <li><a class="nav-item" href="#how">How it works</a></li>
+        <li class="has-dd">
+          <button class="dd-label" type="button" aria-expanded="false" aria-controls="dd-pricing">Pricing<svg class="caret" aria-hidden="true"><use href="#i-caret"/></svg></button>
+          <div class="dd dd--cols" id="dd-pricing">
+            <div class="dd-col">
+              <a href="https://www.finlens.app/accountants-pricing">For Accountants</a>
+              <a href="https://www.finlens.app/founders-pricing">For Founders</a>
+            </div>
+          </div>
+        </li>
+        <li class="has-dd">
+          <button class="dd-label" type="button" aria-expanded="false" aria-controls="dd-resources">Resources<svg class="caret" aria-hidden="true"><use href="#i-caret"/></svg></button>
+          <div class="dd dd--cols" id="dd-resources">
+            <div class="dd-col">
+              <a href="https://www.finlens.app/blogs">Off the Books</a>
+              <a href="https://www.finlens.app/guides">Guides</a>
+              <a href="https://www.finlens.app/tools/month-end-close-checklist">Month-End Close Checklist</a>
+              <a href="https://www.finlens.app/our-story">Our Story</a>
+            </div>
+          </div>
+        </li>
+      </ul>
+    </nav>
+
+    <div class="actions">
+      <a class="act act--login" href="https://app.finlens.app/login">Sign in</a>
+      <a class="act act--demo" href="https://cal.com/finlens/intro"><span>Book a Demo</span></a>
+      <button class="act act--menu" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu"><svg aria-hidden="true"><use href="#g-plus"/></svg></button>
+    </div>
+  </div>
+
+  <div class="mobile-nav" id="mobile-nav" hidden>
+    <nav aria-label="Mobile">
+      <details><summary>Platform<svg aria-hidden="true"><use href="#g-plus"/></svg></summary>
+        <a href="#platform" data-feature="0">Categorize</a><a href="#platform" data-feature="1">Extract</a><a href="#platform" data-feature="2">Review</a><a href="#platform" data-feature="3">Accrue</a><a href="#platform" data-feature="4">Reconcile</a><a href="#platform" data-feature="5">Close</a>
+      </details>
+      <details><summary>Solutions<svg aria-hidden="true"><use href="#g-plus"/></svg></summary>
+        <a href="https://www.finlens.app/accountants">For Accountants</a><a href="https://www.finlens.app/founders">For Founders</a><a href="https://www.finlens.app/features/stripe-revenue-recognition">Stripe Revenue Recognition</a><a href="https://www.finlens.app/features/prepaid-expense-automation">Prepaid Expense Automation</a><a href="https://www.finlens.app/features/deferred-revenue-automation">Deferred Revenue Automation</a><a href="https://www.finlens.app/features/fixed-asset-depreciation">Fixed Asset Depreciation</a><a href="https://www.finlens.app/features/multi-entity-consolidation">Multi Entity Consolidation</a>
+      </details>
+      <a class="m-link" href="#how">How it works</a>
+      <details><summary>Pricing<svg aria-hidden="true"><use href="#g-plus"/></svg></summary>
+        <a href="https://www.finlens.app/accountants-pricing">For Accountants</a><a href="https://www.finlens.app/founders-pricing">For Founders</a>
+      </details>
+      <details><summary>Resources<svg aria-hidden="true"><use href="#g-plus"/></svg></summary>
+        <a href="https://www.finlens.app/blogs">Off the Books</a><a href="https://www.finlens.app/guides">Guides</a><a href="https://www.finlens.app/tools/month-end-close-checklist">Month-End Close Checklist</a><a href="https://www.finlens.app/our-story">Our Story</a>
+      </details>
+      <a class="m-link" href="https://app.finlens.app/login">Sign in</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="hero">
+  <div class="hero-bars" aria-hidden="true"><i style="--s:.041"></i><i style="--s:.073"></i><i style="--s:.114"></i><i style="--s:.151"></i><i style="--s:.197"></i><i style="--s:.275"></i><i style="--s:.56"></i></div>
+
+  <div class="pills" aria-hidden="true">
+    <div class="pills-bg">
+      <i style="--x:15%;--y:265px;--w:96px;--h:20px;--f:#B9C6F7;--b:#98A5EF;--d:.25"></i>
+      <i style="--x:39%;--y:92px;--w:45px;--h:10px;--f:#F9EBA6;--b:#EADC8F;--d:.15"></i>
+      <i style="--x:8%;--y:505px;--w:60px;--h:14px;--f:#F2A9A9;--b:#E69393;--d:.3"></i>
+      <i style="--x:84%;--y:470px;--w:90px;--h:18px;--f:#DDE7F6;--b:#C6D4EA;--d:.2"></i>
+      <i style="--x:68%;--y:70px;--w:52px;--h:12px;--f:#8FE5CC;--b:#5ADEB7;--d:.35"></i>
+    </div>
+    <div class="pills-fg">
+      <span class="pill pill--md" style="--x:11.25%;--y:84px;--f:#DDE7F6;--b:#C6D4EA;--d:.55"><i><svg><use href="#g-tag"/></svg></i><b>Categorization</b></span>
+      <span class="pill pill--lg" style="--x:4%;--y:300px;--f:#7FE3C6;--b:#4FD3AE;--d:.9"><i><svg><use href="#g-swap"/></svg></i><b>Reconciliation</b></span>
+      <span class="pill pill--sm" style="--x:20.500%;--y:512px;--f:#F9EBA6;--b:#EADC8F;--d:.4"><i><svg><use href="#g-cal"/></svg></i><b>Prepaid schedules</b></span>
+      <span class="pill pill--lg pill--r" style="--x:4.500%;--y:118px;--f:#F2A9A9;--b:#E69393;--d:.8"><i><svg><use href="#g-bars"/></svg></i><b>Stripe RevRec</b></span>
+      <span class="pill pill--lg pill--r" style="--x:8.500%;--y:372px;--f:#BFD3FF;--b:#9DBBFA;--d:1"><i><svg><use href="#g-check"/></svg></i><b>Month-end close</b></span>
+      <span class="pill pill--sm pill--r" style="--x:25%;--y:548px;--f:#C9C2F5;--b:#ADA3EE;--d:.45"><i><svg><use href="#g-stack"/></svg></i><b>Accruals</b></span>
+    </div>
+  </div>
+
+  <div class="hero-copy">
+    <div class="pills-row pills-row--top" aria-hidden="true">
+      <span class="pill pill--md" style="--f:#DDE7F6;--b:#C6D4EA"><i><svg><use href="#g-tag"/></svg></i><b>Categorization</b></span>
+      <span class="pill pill--lg" style="--f:#F2A9A9;--b:#E69393"><i><svg><use href="#g-bars"/></svg></i><b>Stripe RevRec</b></span>
+    </div>
+    <a class="badge" href="https://www.ycombinator.com/companies/finlens"><i class="yc" aria-hidden="true">Y</i><span>Backed by Y Combinator</span></a>
+    <h1 class="h1 split" aria-label="Add More Clients Without Adding Headcount.">Add More Clients <br class="br-d">Without Adding Headcount.</h1>
+    <p class="lede">Finlens automates the manual work your team still does by hand. Stripe RevRec, onboarding, prepaid schedules, categorization. All synced back to QuickBooks.</p>
+    <div class="cta-row">
+      <a class="btn" href="https://cal.com/finlens/intro"><span>Book a Demo</span><svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      <a class="btn btn--ghost" href="https://app.finlens.app/signup"><span>Start Free</span></a>
+    </div>
+    <p class="hero-note">Join hundreds of CPA firms already managing their finances smarter.</p>
+    <div class="pills-row pills-row--bot" aria-hidden="true">
+      <span class="pill pill--sm" style="--f:#F9EBA6;--b:#EADC8F"><i><svg><use href="#g-cal"/></svg></i><b>Prepaid schedules</b></span>
+      <span class="pill pill--lg" style="--f:#7FE3C6;--b:#4FD3AE"><i><svg><use href="#g-swap"/></svg></i><b>Reconciliation</b></span>
+    </div>
+  </div>
+
+  <div class="hero-media">
+    <figure class="video-frame">
+      <video id="hero-video" autoplay muted loop playsinline preload="metadata" poster="assets/video/hero-poster.jpg" width="1920" height="1080" aria-describedby="hero-video-desc">
+        <source src="assets/video/hero-720.mp4" type="video/mp4" media="(max-width: 700px)">
+        <source src="assets/video/hero-1080.webm" type="video/webm">
+        <source src="assets/video/hero-1080.mp4" type="video/mp4">
+      </video>
+      <button class="video-toggle" type="button" aria-label="Pause video" aria-pressed="false"><svg aria-hidden="true"><use href="#i-pause"/></svg></button>
+    </figure>
+    <p id="hero-video-desc" class="sr-only">A 34-second silent walkthrough of Finlens: AI categorizes bank transactions and a reviewer approves one exception; an invoice is read and scheduled as a prepaid; Stripe revenue is recognized; the bank account reconciles to zero; and the month-end close checklist completes.</p>
+  </div>
+</section>
+
+<!-- ============ INVESTORS ============ -->
+<section class="logo-marquee" aria-label="Investors">
+  <h2 class="lm-label">Backed by world-class investors.</h2>
+  <div class="lm-window">
+    <ul class="lm-track">
+      <li><img src="assets/img/y-combinator.png" alt="Y Combinator" width="499" height="115" loading="lazy"></li>
+      <li><img src="assets/img/accel.png" alt="Accel" width="426" height="114" loading="lazy"></li>
+      <li><img src="assets/img/wedbush-ventures.png" alt="Wedbush Ventures" width="499" height="115" loading="lazy"></li>
+      <li><img src="assets/img/goodwater-capital.png" alt="Goodwater Capital" width="499" height="115" loading="lazy"></li>
+      <li><img src="assets/img/frontier-ventures.png" alt="Frontier Ventures" width="499" height="115" loading="lazy"></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ INTRO ============ -->
+<section class="centered-text">
+  <div class="block-text center">
+    <p class="label">What Finlens Does</p>
+    <h2 class="h3 split">Close the books in days, not weeks.</h2>
+    <p class="body">From raw transactions to client-ready financials, automated. Your team reviews the exceptions. Finlens does the rest.</p>
+  </div>
+</section>
+
+<!-- ============ CARDS ============ -->
+<section class="cards" aria-label="What Finlens automates">
+  <ul class="cards-grid">
+    <li class="card reveal">
+      <i class="icon-tile"><svg aria-hidden="true"><use href="#g-stack"/></svg></i>
+      <h3 class="h5">Categorize</h3>
+      <p class="card-lede">Every transaction coded and every document read, with a confidence score on each.</p>
+      <ul class="arrows">
+        <li><svg aria-hidden="true"><use href="#i-bullet"/></svg><a href="#platform" data-feature="0">AI categorization</a></li>
+        <li><svg aria-hidden="true"><use href="#i-bullet"/></svg><a href="#platform" data-feature="1">Bills, invoices &amp; receipts</a></li>
+        <li><svg aria-hidden="true"><use href="#i-bullet"/></svg><a href="#platform" data-feature="2">Review queue</a></li>
+      </ul>
+    </li>
+    <li class="card reveal" style="--rd:.08s">
+      <i class="icon-tile"><svg aria-hidden="true"><use href="#g-cal"/></svg></i>
+      <h3 class="h5">Schedule</h3>
+      <p class="card-lede">Prepaids, accruals and revenue recognized period by period, without a spreadsheet.</p>
+      <ul class="arrows">
+        <li><svg aria-hidden="true"><use href="#i-bullet"/></svg><a href="https://www.finlens.app/features/prepaid-expense-automation">Prepaid expenses</a></li>
+        <li><svg aria-hidden="true"><use href="#i-bullet"/></svg><a href="https://www.finlens.app/features/deferred-revenue-automation">Deferred revenue</a></li>
+        <li><svg aria-hidden="true"><use href="#i-bullet"/></svg><a href="https://www.finlens.app/features/stripe-revenue-recognition">Stripe revenue recognition</a></li>
+        <li><svg aria-hidden="true"><use href="#i-bullet"/></svg><a href="https://www.finlens.app/features/fixed-asset-depreciation">Fixed asset depreciation</a></li>
+      </ul>
+    </li>
+    <li class="card reveal" style="--rd:.16s">
+      <i class="icon-tile"><svg aria-hidden="true"><use href="#g-ring"/></svg></i>
+      <h3 class="h5">Close</h3>
+      <p class="card-lede">Reconciled, reviewed and synced to QuickBooks, for every client, every month.</p>
+      <ul class="arrows">
+        <li><svg aria-hidden="true"><use href="#i-bullet"/></svg><a href="#platform" data-feature="4">Reconciliation</a></li>
+        <li><svg aria-hidden="true"><use href="#i-bullet"/></svg><a href="#platform" data-feature="5">Close checklists</a></li>
+        <li><svg aria-hidden="true"><use href="#i-bullet"/></svg><a href="https://www.finlens.app/features/multi-entity-consolidation">Multi-entity consolidation</a></li>
+        <li><svg aria-hidden="true"><use href="#i-bullet"/></svg><a href="https://www.finlens.app/resources/quickbooks-automation">QuickBooks sync</a></li>
+      </ul>
+    </li>
+  </ul>
+</section>
+
+<!-- ============ OUTCOMES ============ -->
+<section class="outcome" id="outcomes">
+  <div class="block-text center">
+    <p class="label">Outcomes</p>
+    <h2 class="h2 split">Faster. Cleaner. Always in sync.</h2>
+  </div>
+
+  <div class="oc reveal" data-carousel aria-roledescription="carousel" aria-label="Outcomes">
+    <span class="oc-tab" aria-hidden="true"></span>
+    <div class="oc-stats">
+      <div class="oc-stack">
+        <div class="oc-stat is-active"><p class="oc-num">3,000+</p><p class="oc-cap">Transactions categorized in seconds</p></div>
+        <div class="oc-stat"><p class="oc-num">1 day</p><p class="oc-cap">To your first automated close</p></div>
+        <div class="oc-stat"><p class="oc-num">200+</p><p class="oc-cap">App integrations</p></div>
+      </div>
+      <div class="oc-progress" aria-hidden="true"><i><b></b></i><i><b></b></i><i><b></b></i></div>
+    </div>
+    <div class="oc-quotes">
+      <svg class="oc-glyph" aria-hidden="true"><use href="#g-quote"/></svg>
+      <div class="oc-stack">
+        <figure class="oc-quote is-active">
+          <p>Connect your QBO and Finlens immediately starts categorizing transactions with AI, across every bank account, card, and data source your clients use.</p>
+          <figcaption><b>AI categorization</b><span>The Finlens platform</span></figcaption>
+        </figure>
+        <figure class="oc-quote">
+          <p>Most firms are fully connected and running their first automated close within one business day. No migration, no data export, no IT involvement.</p>
+          <figcaption><b>Setup</b><span>The Finlens platform</span></figcaption>
+        </figure>
+        <figure class="oc-quote">
+          <p>Reviewed entries post straight to QBO, mapped to the right accounts. Two-way sync keeps your books and Finlens identical. No double entry, no drift.</p>
+          <figcaption><b>QuickBooks sync</b><span>The Finlens platform</span></figcaption>
+        </figure>
+      </div>
+    </div>
+    <div class="oc-ctrls">
+      <button class="ctrl" type="button" data-prev aria-label="Previous outcome"><svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+      <button class="ctrl" type="button" data-next aria-label="Next outcome"><svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+    </div>
+  </div>
+</section>
+
+<!-- ============ HOW IT WORKS ============ -->
+<svg aria-hidden="true" width="0" height="0" style="position:absolute"><defs>
+  <pattern id="h1" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M1 0v5" stroke="#7EA6FF" stroke-width="1.6"/></pattern>
+  <pattern id="h2" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M1 0v5" stroke="#5ADEB7" stroke-width="1.6"/></pattern>
+  <pattern id="h3" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M1 0v5" stroke="#A79CF2" stroke-width="1.6"/></pattern>
+  <pattern id="h4" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M1 0v5" stroke="#EE9A93" stroke-width="1.6"/></pattern>
+  <pattern id="h5" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M1 0v5" stroke="#EADC8F" stroke-width="1.6"/></pattern>
+</defs></svg>
+
+<section class="hiw" id="how">
+  <div class="hiw-stage">
+    <div class="hiw-frames" aria-hidden="true">
+      <div class="hf" data-corner="tr" style="--c:#7EA6FF"><span class="hf-label"><i></i><b>Connect</b></span></div>
+      <div class="hf" data-corner="tl" style="--c:#5ADEB7"><span class="hf-label"><i></i><b>Categorize</b></span></div>
+      <div class="hf" data-corner="bl" style="--c:#A79CF2"><span class="hf-label"><i></i><b>Review</b></span></div>
+      <div class="hf" data-corner="br" style="--c:#EE9A93"><span class="hf-label"><i></i><b>Sync</b></span></div>
+      <div class="hf" data-corner="tr" style="--c:#EADC8F"><span class="hf-label"><i></i><b>Close</b></span></div>
+    </div>
+    <div class="hiw-slot hiw-slot--title"></div>
+    <div class="hiw-slot hiw-slot--dia" aria-hidden="true"></div>
+    <div class="hiw-slot hiw-slot--end"></div>
+  </div>
+
+  <div class="hiw-track">
+    <header class="hiw-head">
+      <div class="hiw-head-in">
+        <h2 class="hiw-title split">How it works</h2>
+        <p class="hiw-sub">Connect once, then let Finlens do the heavy lifting. Your team reviews, approves, and closes faster. Every client, every month.</p>
+      </div>
+    </header>
+
+    <ol class="hiw-steps">
+      <!-- 01 -->
+      <li class="hiw-step" style="--c:#7EA6FF">
+        <figure class="hiw-dia" aria-hidden="true">
+          <svg viewBox="0 0 560 460">
+            <g transform="translate(160 36)"><g class="wb" style="--i:0">
+              <path class="wb-d" d="M0 0l12-12h220v124l-12 12M220 0l12-12"/><rect class="wb-f" width="220" height="124"/>
+              <text class="wb-t" x="14" y="24">QuickBooks Online</text>
+              <circle cx="46" cy="76" r="22" fill="none" stroke="#2A2F3A" stroke-width="7"/>
+              <circle class="c-s spin" cx="46" cy="76" r="22" stroke-width="7" stroke-dasharray="96 138"/>
+              <rect class="c-f" x="86" y="60" width="96" height="22" rx="11"/><text class="ink-t" x="134" y="75" text-anchor="middle">Connected</text>
+              <text class="wb-s" x="86" y="102">Full history imported</text>
+            </g></g>
+            <g transform="translate(24 222)"><g class="wb" style="--i:1">
+              <path class="wb-d" d="M0 0l12-12h236v138l-12 12M236 0l12-12"/><rect class="wb-f" width="236" height="138"/>
+              <text class="wb-t" x="14" y="24">Bank &amp; card feeds</text>
+              <text class="wb-s" x="14" y="54">Chase ••4821</text><rect class="c-f grow" x="112" y="45" width="108" height="11"/>
+              <text class="wb-s" x="14" y="82">Mercury ••0193</text><rect class="c-s" x="112.500" y="73.500" width="70" height="10" fill="url(#h1)"/>
+              <text class="wb-s" x="14" y="110">Brex ••7730</text><rect class="c-f grow" x="112" y="101" width="88" height="11" opacity=".55"/>
+            </g></g>
+            <g transform="translate(306 246)"><g class="wb" style="--i:2">
+              <path class="wb-d" d="M0 0l12-12h230v132l-12 12M230 0l12-12"/><rect class="wb-f" width="230" height="132"/>
+              <text class="wb-t" x="14" y="24">Payments</text>
+              <rect class="c-s" x="18.500" y="44.500" width="46" height="46" fill="url(#h1)"/>
+              <rect class="c-s" x="92.500" y="44.500" width="46" height="46" fill="url(#h1)"/>
+              <rect class="c-f" x="166" y="44" width="47" height="47"/>
+              <path class="c-s" d="M65 68h27M139 68h27"/><circle class="node" cx="78.500" cy="68" r="3.500"/><circle class="node" cx="152.500" cy="68" r="3.500"/>
+              <text class="wb-s" x="41" y="112" text-anchor="middle">Stripe</text><text class="wb-s" x="115" y="112" text-anchor="middle">Feed</text><text class="wb-s" x="189" y="112" text-anchor="middle">Finlens</text>
+            </g></g>
+          </svg>
+        </figure>
+        <article class="hiw-card">
+          <div class="hc-top"><h3 class="h5">Connect your accounts</h3><span class="hc-idx">01</span></div>
+          <p>Link QuickBooks Online and your clients' bank, card, and payment feeds in minutes. Finlens imports the full history and keeps every transaction flowing in automatically. No CSV wrangling.</p>
+          <ul class="arrows arrows--dark">
+            <li><svg aria-hidden="true"><use href="#i-bullet-fill"/></svg>QuickBooks Online</li>
+            <li><svg aria-hidden="true"><use href="#i-bullet-fill"/></svg>Bank, card, and payment feeds</li>
+            <li><svg aria-hidden="true"><use href="#i-bullet-fill"/></svg>Full history imported</li>
+          </ul>
+        </article>
+      </li>
+
+      <!-- 02 -->
+      <li class="hiw-step" style="--c:#5ADEB7">
+        <figure class="hiw-dia" aria-hidden="true">
+          <svg viewBox="0 0 560 460">
+            <g transform="translate(30 40)"><g class="wb" style="--i:0">
+              <path class="wb-d" d="M0 0l12-12h284v136l-12 12M284 0l12-12"/><rect class="wb-f" width="284" height="136"/>
+              <text class="wb-t" x="14" y="24">Transactions</text>
+              <text class="wb-s" x="14" y="54">Uber</text><rect class="c-f" x="92" y="40" width="100" height="20" rx="10"/><text class="ink-t" x="142" y="54" text-anchor="middle">Travel</text><text class="wb-t" x="268" y="54" text-anchor="end">98%</text>
+              <text class="wb-s" x="14" y="84">AWS</text><rect class="c-f" x="92" y="70" width="100" height="20" rx="10"/><text class="ink-t" x="142" y="84" text-anchor="middle">Software</text><text class="wb-t" x="268" y="84" text-anchor="end">96%</text>
+              <text class="wb-s" x="14" y="114">Staples</text><rect class="c-s" x="92.500" y="100.500" width="99" height="19" rx="9.500"/><text class="c-t" x="142" y="114" text-anchor="middle">Office?</text><text class="c-t b" x="268" y="114" text-anchor="end">72%</text>
+            </g></g>
+            <g transform="translate(346 150)"><g class="wb" style="--i:1">
+              <path class="wb-d" d="M0 0l12-12h186v152l-12 12M186 0l12-12"/><rect class="wb-f" width="186" height="152"/>
+              <text class="wb-t" x="14" y="24">Documents</text>
+              <rect class="c-s" x="14.500" y="40.500" width="58" height="76"/><path class="c-s" d="M24 54h38M24 64h38M24 74h24"/><rect x="24" y="86" width="38" height="20" fill="url(#h2)"/>
+              <rect class="c-s" x="86.500" y="40.500" width="84" height="19" rx="9.500"/><text class="c-t" x="128" y="54" text-anchor="middle">Vendor</text>
+              <rect class="c-s" x="86.500" y="68.500" width="84" height="19" rx="9.500"/><text class="c-t" x="128" y="82" text-anchor="middle">Amount</text>
+              <rect class="c-f" x="86" y="96" width="85" height="20" rx="10"/><text class="ink-t" x="128" y="110" text-anchor="middle">Line items</text>
+              <text class="wb-s" x="14" y="138">Extracted with AI</text>
+            </g></g>
+            <g transform="translate(86 250)"><g class="wb" style="--i:2">
+              <path class="wb-d" d="M0 0l12-12h224v130l-12 12M224 0l12-12"/><rect class="wb-f" width="224" height="130"/>
+              <text class="wb-t" x="14" y="24">Journal entry</text>
+              <text class="wb-s" x="14" y="54">Dr  Prepaid expenses</text><rect x="140" y="45" width="70" height="11" fill="url(#h2)"/>
+              <text class="wb-s" x="14" y="80">Cr  Cash</text><rect class="c-f grow" x="140" y="71" width="70" height="11"/>
+              <rect class="c-f" x="14" y="96" width="74" height="20" rx="10"/><text class="ink-t" x="51" y="110" text-anchor="middle">Drafted</text>
+            </g></g>
+          </svg>
+        </figure>
+        <article class="hiw-card">
+          <div class="hc-top"><h3 class="h5">AI categorizes everything</h3><span class="hc-idx">02</span></div>
+          <p>Finlens categorizes every transaction, pulls data from bills and receipts, and drafts your journal entries and accruals. Each one gets a confidence score, so your team knows what to trust and what to check.</p>
+          <ul class="arrows arrows--dark">
+            <li><svg aria-hidden="true"><use href="#i-bullet-fill"/></svg>Every transaction categorized</li>
+            <li><svg aria-hidden="true"><use href="#i-bullet-fill"/></svg>Bills and receipts extracted</li>
+            <li><svg aria-hidden="true"><use href="#i-bullet-fill"/></svg>Journal entries and accruals drafted</li>
+          </ul>
+        </article>
+      </li>
+
+      <!-- 03 -->
+      <li class="hiw-step" style="--c:#A79CF2">
+        <figure class="hiw-dia" aria-hidden="true">
+          <svg viewBox="0 0 560 460">
+            <g transform="translate(24 60)"><g class="wb" style="--i:0">
+              <path class="wb-d" d="M0 0l12-12h270v150l-12 12M270 0l12-12"/><rect class="wb-f" width="270" height="150"/>
+              <text class="wb-t" x="14" y="24">Review queue</text>
+              <text class="wb-s" x="14" y="46">Date</text><text class="wb-s" x="78" y="46">Confidence</text>
+              <text class="wb-t" x="14" y="72">12 Apr</text><text class="wb-s" x="78" y="72">Strong</text><rect class="c-f" x="158" y="58" width="98" height="20" rx="10"/><text class="ink-t" x="207" y="72" text-anchor="middle">Approved</text>
+              <text class="wb-t" x="14" y="102">14 Apr</text><text class="wb-s" x="78" y="102">Strong</text><rect class="c-s" x="158.500" y="88.500" width="97" height="19" rx="9.500"/><path class="c-s" d="m170 95 5 5m0-5-5 5M184 98l3 3 5-6"/><text class="wb-t" x="224" y="102" text-anchor="middle">Approve</text>
+              <text class="wb-t" x="14" y="132">18 Apr</text><text class="c-t" x="78" y="132">Uncertain</text><rect class="c-s" x="158.500" y="118.500" width="97" height="19" rx="9.500"/><path class="c-s" d="m170 125 5 5m0-5-5 5M184 128l3 3 5-6"/><text class="wb-t" x="224" y="132" text-anchor="middle">Approve</text>
+            </g></g>
+            <g transform="translate(336 30)"><g class="wb" style="--i:1">
+              <path class="wb-d" d="M0 0l12-12h196v148l-12 12M196 0l12-12"/><rect class="wb-f" width="196" height="148"/>
+              <text class="wb-t" x="14" y="24">Clears on its own</text>
+              <circle cx="98" cy="84" r="34" fill="none" stroke="#2A2F3A" stroke-width="11"/>
+              <circle class="c-s spin" cx="98" cy="84" r="34" stroke-width="11" stroke-dasharray="176 214"/>
+              <path d="m88 85 7 7 14-15" fill="none" stroke="#fff" stroke-width="3"/>
+              <text class="wb-s" x="98" y="138" text-anchor="middle">High-confidence work</text>
+            </g></g>
+            <g transform="translate(240 266)"><g class="wb" style="--i:2">
+              <path class="wb-d" d="M0 0l12-12h290v112l-12 12M290 0l12-12"/><rect class="wb-f" width="290" height="112"/>
+              <text class="wb-t" x="14" y="24">Full audit trail</text>
+              <path d="M22 54h246" stroke="#4A4F5A"/>
+              <circle class="c-f" cx="22" cy="54" r="5"/><circle class="c-f" cx="104" cy="54" r="5"/><circle class="node" cx="186" cy="54" r="4.500"/><circle class="node" cx="268" cy="54" r="4.500"/>
+              <rect class="c-s" x="14.500" y="74.500" width="150" height="21" rx="10.500"/><text class="c-t" x="89" y="89" text-anchor="middle">Every decision logged</text>
+            </g></g>
+          </svg>
+        </figure>
+        <article class="hiw-card">
+          <div class="hc-top"><h3 class="h5">Your team reviews what matters</h3><span class="hc-idx">03</span></div>
+          <p>High-confidence work clears on its own. Only the exceptions reach your accountants. One-click approval, a category dropdown mapped to your QBO chart of accounts, and a full audit trail on every decision.</p>
+          <ul class="arrows arrows--dark">
+            <li><svg aria-hidden="true"><use href="#i-bullet-fill"/></svg>One-click approval</li>
+            <li><svg aria-hidden="true"><use href="#i-bullet-fill"/></svg>Mapped to your QBO chart of accounts</li>
+            <li><svg aria-hidden="true"><use href="#i-bullet-fill"/></svg>Full audit trail on every decision</li>
+          </ul>
+        </article>
+      </li>
+
+      <!-- 04 -->
+      <li class="hiw-step" style="--c:#EE9A93">
+        <figure class="hiw-dia" aria-hidden="true">
+          <svg viewBox="0 0 560 460">
+            <g transform="translate(120 36)"><g class="wb" style="--i:0">
+              <path class="wb-d" d="M0 0l12-12h310v134l-12 12M310 0l12-12"/><rect class="wb-f" width="310" height="134"/>
+              <text class="wb-t" x="14" y="24">Two-way sync</text>
+              <rect class="c-f" x="30" y="44" width="54" height="54"/><rect class="c-s" x="226.500" y="44.500" width="53" height="53" fill="url(#h4)"/>
+              <path class="c-s" d="M96 62h112m-6-5 6 5-6 5M214 82H102m6-5-6 5 6 5"/>
+              <circle class="node flow" cx="152" cy="62" r="3.500"/><circle class="node flow flow--b" cx="158" cy="82" r="3.500"/>
+              <text class="wb-s" x="57" y="118" text-anchor="middle">Finlens</text><text class="wb-s" x="253" y="118" text-anchor="middle">QuickBooks</text>
+            </g></g>
+            <g transform="translate(24 232)"><g class="wb" style="--i:1">
+              <path class="wb-d" d="M0 0l12-12h240v140l-12 12M240 0l12-12"/><rect class="wb-f" width="240" height="140"/>
+              <text class="wb-t" x="14" y="24">Reconciliation</text>
+              <text class="wb-s" x="14" y="54">Bank</text><rect class="c-f grow" x="64" y="45" width="160" height="11"/>
+              <text class="wb-s" x="14" y="80">Books</text><rect class="c-s" x="64.500" y="71.500" width="159" height="10" fill="url(#h4)"/>
+              <rect class="c-f" x="14" y="102" width="136" height="22" rx="11"/><text class="ink-t" x="82" y="117" text-anchor="middle">Difference $0.00</text>
+            </g></g>
+            <g transform="translate(304 226)"><g class="wb" style="--i:2">
+              <path class="wb-d" d="M0 0l12-12h232v152l-12 12M232 0l12-12"/><rect class="wb-f" width="232" height="152"/>
+              <text class="wb-t" x="14" y="24">Posted to QBO</text>
+              <rect class="c-f" x="14" y="42" width="15" height="15"/><path d="m17 50 3 3 6-7" fill="none" stroke="#0C0E13" stroke-width="2"/><text class="wb-s" x="40" y="54">JE-1042  Prepaid schedule</text>
+              <rect class="c-f" x="14" y="72" width="15" height="15"/><path d="m17 80 3 3 6-7" fill="none" stroke="#0C0E13" stroke-width="2"/><text class="wb-s" x="40" y="84">JE-1043  Accrual</text>
+              <rect class="c-f" x="14" y="102" width="15" height="15"/><path d="m17 110 3 3 6-7" fill="none" stroke="#0C0E13" stroke-width="2"/><text class="wb-s" x="40" y="114">JE-1044  Stripe revenue</text>
+              <text class="wb-s" x="14" y="140">Mapped to the right accounts</text>
+            </g></g>
+          </svg>
+        </figure>
+        <article class="hiw-card">
+          <div class="hc-top"><h3 class="h5">Sync back to QuickBooks</h3><span class="hc-idx">04</span></div>
+          <p>Reviewed entries post straight to QBO, mapped to the right accounts, with reconciliation done before you even open QuickBooks. Two-way sync keeps your books and Finlens identical.</p>
+          <ul class="arrows arrows--dark">
+            <li><svg aria-hidden="true"><use href="#i-bullet-fill"/></svg>Entries post straight to QBO</li>
+            <li><svg aria-hidden="true"><use href="#i-bullet-fill"/></svg>Reconciliation done first</li>
+            <li><svg aria-hidden="true"><use href="#i-bullet-fill"/></svg>Two-way sync</li>
+          </ul>
+        </article>
+      </li>
+
+      <!-- 05 -->
+      <li class="hiw-step" style="--c:#EADC8F">
+        <figure class="hiw-dia" aria-hidden="true">
+          <svg viewBox="0 0 560 460">
+            <g transform="translate(30 34)"><g class="wb" style="--i:0">
+              <path class="wb-d" d="M0 0l12-12h262v168l-12 12M262 0l12-12"/><rect class="wb-f" width="262" height="168"/>
+              <text class="wb-t" x="14" y="24">Close checklist</text>
+              <rect class="c-f" x="14" y="42" width="15" height="15"/><path d="m17 50 3 3 6-7" fill="none" stroke="#0C0E13" stroke-width="2"/><text class="wb-s" x="40" y="54">Bank reconciliation</text><text class="wb-s" x="248" y="54" text-anchor="end">Done</text>
+              <rect class="c-f" x="14" y="72" width="15" height="15"/><path d="m17 80 3 3 6-7" fill="none" stroke="#0C0E13" stroke-width="2"/><text class="wb-s" x="40" y="84">AP / AR reconciliation</text><text class="wb-s" x="248" y="84" text-anchor="end">Done</text>
+              <rect class="c-f" x="14" y="102" width="15" height="15"/><path d="m17 110 3 3 6-7" fill="none" stroke="#0C0E13" stroke-width="2"/><text class="wb-s" x="40" y="114">Accruals posted</text><text class="wb-s" x="248" y="114" text-anchor="end">Done</text>
+              <rect class="c-s" x="14.500" y="132.500" width="14" height="14"/><text class="wb-t" x="40" y="144">Final sign-off</text><text class="c-t" x="248" y="144" text-anchor="end">Due today</text>
+            </g></g>
+            <g transform="translate(340 70)"><g class="wb" style="--i:1">
+              <path class="wb-d" d="M0 0l12-12h190v140l-12 12M190 0l12-12"/><rect class="wb-f" width="190" height="140"/>
+              <text class="wb-t" x="14" y="24">Every client</text>
+              <rect class="c-f" x="16" y="40" width="32" height="32"/><rect class="c-f" x="58" y="40" width="32" height="32"/><rect class="c-f" x="100" y="40" width="32" height="32"/><rect class="c-s" x="142.500" y="40.500" width="31" height="31" fill="url(#h5)"/>
+              <rect class="c-f" x="16" y="82" width="32" height="32"/><rect class="c-f" x="58" y="82" width="32" height="32"/><rect class="c-s" x="100.500" y="82.500" width="31" height="31" fill="url(#h5)"/><rect class="c-s" x="142.500" y="82.500" width="31" height="31"/>
+              <text class="wb-s" x="16" y="130">Status across your book</text>
+            </g></g>
+            <g transform="translate(160 268)"><g class="wb" style="--i:2">
+              <path class="wb-d" d="M0 0l12-12h270v124l-12 12M270 0l12-12"/><rect class="wb-f" width="270" height="124"/>
+              <text class="wb-t" x="14" y="24">Time to close</text>
+              <rect x="18" y="38" width="26" height="70" fill="url(#h5)"/><rect x="52" y="50" width="26" height="58" fill="url(#h5)"/><rect x="86" y="64" width="26" height="44" fill="url(#h5)"/><rect x="120" y="80" width="26" height="28" fill="url(#h5)"/><rect class="c-f rise" x="154" y="92" width="26" height="16"/>
+              <rect class="c-f" x="196" y="44" width="60" height="22" rx="11"/><text class="ink-t" x="226" y="59" text-anchor="middle">Days</text>
+              <text class="wb-s" x="226" y="84" text-anchor="middle">not weeks</text>
+            </g></g>
+          </svg>
+        </figure>
+        <article class="hiw-card">
+          <div class="hc-top"><h3 class="h5">Close with confidence</h3><span class="hc-idx">05</span></div>
+          <p>Track every task across every client, see where the time goes, and act on what needs attention. Books closed in days, not weeks. Month after month.</p>
+          <ul class="arrows arrows--dark">
+            <li><svg aria-hidden="true"><use href="#i-bullet-fill"/></svg>Every task, every client</li>
+            <li><svg aria-hidden="true"><use href="#i-bullet-fill"/></svg>See where the time goes</li>
+            <li><svg aria-hidden="true"><use href="#i-bullet-fill"/></svg>Books closed in days, not weeks</li>
+          </ul>
+        </article>
+      </li>
+    </ol>
+
+    <div class="hiw-end">
+      <div class="hiw-end-in">
+        <h3 class="hiw-end-title">From bank feed to closed books.</h3>
+        <a class="btn btn--line" href="https://cal.com/finlens/intro"><span>Book a Demo</span><svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PLATFORM ============ -->
+<section class="platform" id="platform">
+  <div class="block-text center">
+    <p class="label">The Platform</p>
+    <h2 class="h3 split">Six steps, one platform, every month.</h2>
+  </div>
+
+  <div class="pf" data-features>
+    <ol class="pf-list">
+      <li class="pf-item is-open">
+        <button class="pf-btn" type="button" id="pf-b0" aria-expanded="true" aria-controls="pf-p0"><span class="pf-idx">01</span><span class="pf-name">Categorize</span><span class="pf-pm" aria-hidden="true"></span></button>
+        <div class="pf-panel" id="pf-p0" role="region" aria-labelledby="pf-b0"><div class="pf-inner">
+          <h3>AI categorizes every transaction automatically</h3>
+          <p>Connect your QBO and Finlens immediately starts categorizing transactions with AI, across every bank account, card, and data source your clients use.</p>
+          <ul class="arrows">
+            <li><svg aria-hidden="true"><use href="#i-bullet"/></svg>3,000+ transactions categorized in seconds</li>
+            <li><svg aria-hidden="true"><use href="#i-bullet"/></svg>AI confidence scores flag anything uncertain</li>
+            <li><svg aria-hidden="true"><use href="#i-bullet"/></svg>Rules engine learns from your corrections over time</li>
+          </ul>
+        </div></div>
+        <i class="pf-prog" aria-hidden="true"><b></b></i>
+      </li>
+      <li class="pf-item">
+        <button class="pf-btn" type="button" id="pf-b1" aria-expanded="false" aria-controls="pf-p1"><span class="pf-idx">02</span><span class="pf-name">Extract</span><span class="pf-pm" aria-hidden="true"></span></button>
+        <div class="pf-panel" id="pf-p1" role="region" aria-labelledby="pf-b1"><div class="pf-inner">
+          <h3>Bills, invoices &amp; receipts, extracted automatically</h3>
+          <p>Finlens pulls documents straight from your email or bulk uploads, extracts every field with AI, maps to your chart of accounts, and posts the journal entry to QBO. One less tool. One less bill.</p>
+          <ul class="arrows">
+            <li><svg aria-hidden="true"><use href="#i-bullet"/></svg>Gmail sync, email parsing, or bulk PDF / CSV / XML upload</li>
+            <li><svg aria-hidden="true"><use href="#i-bullet"/></svg>AI extracts vendor, amount, date, and line items from any format</li>
+            <li><svg aria-hidden="true"><use href="#i-bullet"/></svg>Auto-mapped to your COA, with no manual account coding</li>
+            <li><svg aria-hidden="true"><use href="#i-bullet"/></svg>Cash applied and journal entry posted to QBO automatically</li>
+          </ul>
+        </div></div>
+        <i class="pf-prog" aria-hidden="true"><b></b></i>
+      </li>
+      <li class="pf-item">
+        <button class="pf-btn" type="button" id="pf-b2" aria-expanded="false" aria-controls="pf-p2"><span class="pf-idx">03</span><span class="pf-name">Review</span><span class="pf-pm" aria-hidden="true"></span></button>
+        <div class="pf-panel" id="pf-p2" role="region" aria-labelledby="pf-b2"><div class="pf-inner">
+          <h3>Your team reviews. AI does the heavy lifting.</h3>
+          <p>Low-confidence categorizations are surfaced for human review. Your accountants make the call, and Finlens remembers it for next time.</p>
+          <ul class="arrows">
+            <li><svg aria-hidden="true"><use href="#i-bullet"/></svg>One-click approval for high-confidence entries</li>
+            <li><svg aria-hidden="true"><use href="#i-bullet"/></svg>Category dropdown with QBO chart of accounts</li>
+            <li><svg aria-hidden="true"><use href="#i-bullet"/></svg>Full audit trail of every decision made</li>
+          </ul>
+        </div></div>
+        <i class="pf-prog" aria-hidden="true"><b></b></i>
+      </li>
+      <li class="pf-item">
+        <button class="pf-btn" type="button" id="pf-b3" aria-expanded="false" aria-controls="pf-p3"><span class="pf-idx">04</span><span class="pf-name">Accrue</span><span class="pf-pm" aria-hidden="true"></span></button>
+        <div class="pf-panel" id="pf-p3" role="region" aria-labelledby="pf-b3"><div class="pf-inner">
+          <h3>Accruals and journal entries, drafted automatically</h3>
+          <p>Finlens detects prepayments, schedules accruals, and drafts journal entries based on your transaction data. No more building JEs from scratch every month.</p>
+          <ul class="arrows">
+            <li><svg aria-hidden="true"><use href="#i-bullet"/></svg>Automated accrual schedules synced to QBO</li>
+            <li><svg aria-hidden="true"><use href="#i-bullet"/></svg>Journal entries drafted from Stripe, bills, and invoices</li>
+            <li><svg aria-hidden="true"><use href="#i-bullet"/></svg>Period-by-period recognition calculated automatically</li>
+          </ul>
+        </div></div>
+        <i class="pf-prog" aria-hidden="true"><b></b></i>
+      </li>
+      <li class="pf-item">
+        <button class="pf-btn" type="button" id="pf-b4" aria-expanded="false" aria-controls="pf-p4"><span class="pf-idx">05</span><span class="pf-name">Reconcile</span><span class="pf-pm" aria-hidden="true"></span></button>
+        <div class="pf-panel" id="pf-p4" role="region" aria-labelledby="pf-b4"><div class="pf-inner">
+          <h3>Reconciliation done before you even open QBO</h3>
+          <p>Finlens automatically matches transactions, identifies discrepancies, and generates reconciliation entries, so your team spends minutes reviewing, not hours reconciling.</p>
+          <ul class="arrows">
+            <li><svg aria-hidden="true"><use href="#i-bullet"/></svg>Bank and balance sheet accounts reconciled automatically</li>
+            <li><svg aria-hidden="true"><use href="#i-bullet"/></svg>Stripe, credit cards, and bank feeds matched in real time</li>
+            <li><svg aria-hidden="true"><use href="#i-bullet"/></svg>Exceptions flagged with suggested fixes</li>
+          </ul>
+        </div></div>
+        <i class="pf-prog" aria-hidden="true"><b></b></i>
+      </li>
+      <li class="pf-item">
+        <button class="pf-btn" type="button" id="pf-b5" aria-expanded="false" aria-controls="pf-p5"><span class="pf-idx">06</span><span class="pf-name">Close</span><span class="pf-pm" aria-hidden="true"></span></button>
+        <div class="pf-panel" id="pf-p5" role="region" aria-labelledby="pf-b5"><div class="pf-inner">
+          <h3>Track every task. Close with confidence.</h3>
+          <p>A structured close workflow keeps your whole team aligned, from AP/AR reconciliation to final sign-off. Every task assigned, tracked, and documented.</p>
+          <ul class="arrows">
+            <li><svg aria-hidden="true"><use href="#i-bullet"/></svg>Customizable close checklists per client</li>
+            <li><svg aria-hidden="true"><use href="#i-bullet"/></svg>Real-time status across all open tasks</li>
+            <li><svg aria-hidden="true"><use href="#i-bullet"/></svg>Time elapsed tracking and due date alerts</li>
+          </ul>
+        </div></div>
+        <i class="pf-prog" aria-hidden="true"><b></b></i>
+      </li>
+    </ol>
+
+    <div class="pf-stage">
+      <span class="pf-blk pf-blk--a" aria-hidden="true"></span><span class="pf-blk pf-blk--b" aria-hidden="true"></span>
+      <div class="pf-shots">
+        <figure class="pf-shot is-active"><img src="assets/img/features-transactions.png" alt="Finlens transactions view with AI categories and confidence scores" width="1530" height="960"></figure>
+        <figure class="pf-shot"><img src="assets/img/features-document-extraction.png" alt="Finlens document extraction view reading an invoice" width="1530" height="960" loading="lazy"></figure>
+        <figure class="pf-shot"><img src="assets/img/features-review.png" alt="Finlens review queue with one-click approval" width="1530" height="960" loading="lazy"></figure>
+        <figure class="pf-shot"><img src="assets/img/feature-journal.png" alt="Finlens accruals and journal entries view" width="1530" height="960" loading="lazy"></figure>
+        <figure class="pf-shot"><img src="assets/img/features-reconciliation.png" alt="Finlens reconciliation view matching bank and ledger" width="1530" height="960" loading="lazy"></figure>
+        <figure class="pf-shot"><img src="assets/img/features-month-close.png" alt="Finlens month-end close checklist" width="1530" height="960" loading="lazy"></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ROI ============ -->
+<section class="roi" id="roi">
+  <div class="block-text center">
+    <p class="label">ROI Calculator</p>
+    <h2 class="h3 split">See exactly what Finlens is worth to your firm.</h2>
+    <p class="body">Adjust the sliders to match your firm. We'll show you what you're leaving on the table every month.</p>
+  </div>
+
+  <div class="rc reveal">
+    <span class="oc-tab" aria-hidden="true"></span>
+    <form class="rc-in" onsubmit="return false">
+      <div class="field">
+        <div class="field-top"><label for="roi-acc">How many accountants on your team?</label><output id="roi-acc-out" for="roi-acc">5</output></div>
+        <input type="range" id="roi-acc" min="1" max="50" step="1" value="5">
+      </div>
+      <div class="field">
+        <div class="field-top"><label for="roi-cli">How many clients does each accountant manage?</label><output id="roi-cli-out" for="roi-cli">8</output></div>
+        <input type="range" id="roi-cli" min="1" max="50" step="1" value="8">
+      </div>
+      <div class="field">
+        <div class="field-top"><label for="roi-rate">What's your average billing rate?</label><output id="roi-rate-out" for="roi-rate">$150 / hr</output></div>
+        <input type="range" id="roi-rate" min="50" max="250" step="5" value="150">
+      </div>
+      <p class="fine">Estimates based on firms automating reconciliation, categorization, and document extraction with Finlens.</p>
+    </form>
+    <div class="rc-out" aria-live="polite">
+      <div class="rc-hero">
+        <p class="rc-cap">Hours saved per month</p>
+        <p class="rc-num" id="roi-hrs">240 hrs</p>
+      </div>
+      <div class="rc-row">
+        <div><p class="rc-cap">Value recovered monthly</p><p class="rc-mid" id="roi-val">$36k</p></div>
+        <div><p class="rc-cap">Annual value</p><p class="rc-mid" id="roi-ann">$432k</p></div>
+      </div>
+      <div class="rc-add">
+        <div><p class="rc-cap">Additional clients you could serve</p><p class="rc-mid" id="roi-add">+5 clients</p></div>
+        <p class="rc-tag">without adding headcount</p>
+      </div>
+    </div>
+    <div class="rc-cta">
+      <span>No commitment. 30-minute call.</span>
+      <a class="btn" href="https://cal.com/finlens/intro"><span>Book a Demo</span><svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ INTEGRATIONS ============ -->
+<section class="link-grid" id="integrations">
+  <div class="block-text center">
+    <p class="label">Integrations</p>
+    <h2 class="h3 split">Integrate with your favourite tools</h2>
+    <p class="body">Connect to 200+ app integrations. Find and connect to your favourite tool.</p>
+  </div>
+  <ul class="lg-grid">
+    <li class="reveal"><img src="assets/img/qb-bordered-logo.png" alt="" width="120" height="120" loading="lazy"><b>QuickBooks</b><span>Accounting</span></li>
+    <li class="reveal" style="--rd:.05s"><img src="assets/img/stripe-logo.png" alt="" width="120" height="120" loading="lazy"><b>Stripe</b><span>Payments</span></li>
+    <li class="reveal" style="--rd:.1s"><img src="assets/img/plaid-logo.png" alt="" width="120" height="120" loading="lazy"><b>Plaid</b><span>Bank feeds</span></li>
+    <li class="reveal"><img src="assets/img/mercury-bank-logo.png" alt="" width="120" height="120" loading="lazy"><b>Mercury</b><span>Banking</span></li>
+    <li class="reveal" style="--rd:.05s"><img src="assets/img/brex-logo.png" alt="" width="120" height="120" loading="lazy"><b>Brex</b><span>Cards</span></li>
+    <li class="reveal" style="--rd:.1s"><img src="assets/img/chase-logo.png" alt="" width="120" height="120" loading="lazy"><b>Chase</b><span>Banking</span></li>
+    <li class="reveal"><img src="assets/img/slack-logo.png" alt="" width="120" height="120" loading="lazy"><b>Slack</b><span>Alerts</span></li>
+    <li class="reveal" style="--rd:.05s"><img src="assets/img/sheets-logo.png" alt="" width="120" height="120" loading="lazy"><b>Google Sheets</b><span>Reporting</span></li>
+    <li class="lg-more reveal" style="--rd:.1s"><p>Don't see yours? Finlens connects to 200+ apps.</p><a class="text-cta" href="https://cal.com/finlens/intro">Book a Demo<svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+  </ul>
+</section>
+
+<!-- ============ SECURITY ============ -->
+<section class="security" id="security">
+  <div class="sec-side">
+    <p class="label">Security</p>
+    <h2 class="h3 split">Enterprise-grade by default.</h2>
+    <p class="body">Passwordless auth, cryptographically-verified integrations, and a tamper-evident audit trail. Defense in depth on every request, not bolted on.</p>
+    <p class="sec-note"><svg aria-hidden="true"><use href="#g-shield"/></svg>Your client data is never shared, sold, or used to train AI models.</p>
+  </div>
+  <ul class="sec-list">
+    <li class="reveal"><i class="icon-tile icon-tile--sm"><svg aria-hidden="true"><use href="#g-link"/></svg></i><div><h3 class="h6">Passwordless authentication</h3><p>No password to steal, phish, or reuse. Cryptographic magic-link sign-in removes the credential-theft vector behind most fintech breaches.</p></div></li>
+    <li class="reveal"><i class="icon-tile icon-tile--sm"><svg aria-hidden="true"><use href="#g-lock"/></svg></i><div><h3 class="h6">Bank-grade authorization</h3><p>Seven checks before anything touches your books: identity, role-based access, firm permissions, workspace isolation, and rate limiting on every request.</p></div></li>
+    <li class="reveal"><i class="icon-tile icon-tile--sm"><svg aria-hidden="true"><use href="#g-check"/></svg></i><div><h3 class="h6">Verified integrations</h3><p>Verified on every request. Stripe, Plaid and QuickBooks webhooks are signed and replay-protected.</p></div></li>
+    <li class="reveal"><i class="icon-tile icon-tile--sm"><svg aria-hidden="true"><use href="#g-list"/></svg></i><div><h3 class="h6">Tamper-evident audit trail</h3><p>Know in seconds, not weeks. Every post, JE, and permission change is logged with end-to-end tracing and 24/7 anomaly detection.</p></div></li>
+    <li class="reveal"><i class="icon-tile icon-tile--sm"><svg aria-hidden="true"><use href="#g-vault"/></svg></i><div><h3 class="h6">Isolated &amp; encrypted</h3><p>Your data, in its own vault. Tenant isolation at the database layer, TLS 1.3 in transit, and OAuth credentials encrypted at rest.</p></div></li>
+  </ul>
+</section>
+
+<!-- ============ STEPPED BAND ============ -->
+<div class="hbars" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+
+<!-- ============ INSIGHTS ============ -->
+<section class="articles" id="insights">
+  <div class="art-head">
+    <p class="label">Off the Books</p>
+    <h2 class="h3 split">Notes on closing faster.</h2>
+  </div>
+  <ul class="art-list">
+    <li class="reveal">
+      <a class="entry" href="https://www.finlens.app/blogs/bank-reconciliation-quickbooks-online">
+        <figure class="entry-img">
+          <svg viewBox="0 0 375 259" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="375" height="259" fill="#C9DAFF"/><path fill="#0556E3" d="M0 0h125v52H0zM250 0h125v104H250zM0 155h62v104H0zM125 207h250v52H125z"/><path fill="#8FB2FF" d="M125 0h63v52h-63zM312 104h63v51h-63zM62 207h63v52H62z"/><rect x="143" y="85" width="89" height="89" rx="18" fill="#fff"/><use href="#g-swap" x="163" y="105" width="49" height="49" style="color:#0C0E13"/></svg>
+        </figure>
+        <p class="entry-meta"><time datetime="2026-11-23">Nov 23, 2026</time><i></i><span>Reconciliation</span></p>
+        <h3 class="entry-title">Bank reconciliation for QuickBooks Online, for when bank rules aren't enough</h3>
+      </a>
+    </li>
+    <li class="reveal" style="--rd:.08s">
+      <a class="entry" href="https://www.finlens.app/blogs/month-end-close-automation-quickbooks-online">
+        <figure class="entry-img">
+          <svg viewBox="0 0 375 259" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="375" height="259" fill="#FBEFC0"/><path fill="#E7C83F" d="M187 0h188v52H187zM0 52h62v51H0zM0 207h125v52H0zM250 155h125v52H250z"/><path fill="#F4DE85" d="M62 0h125v52H62zM125 207h125v52H125zM312 52h63v103h-63z"/><circle cx="140" cy="130" r="42" fill="#fff"/><circle cx="236" cy="130" r="42" fill="#fff"/><use href="#g-check" x="118" y="108" width="44" height="44" style="color:#0C0E13"/><use href="#g-cal" x="214" y="108" width="44" height="44" style="color:#0C0E13"/></svg>
+        </figure>
+        <p class="entry-meta"><time datetime="2026-11-23">Nov 23, 2026</time><i></i><span>Month-end close</span></p>
+        <h3 class="entry-title">Month-end close automation for QuickBooks Online</h3>
+      </a>
+    </li>
+    <li class="reveal" style="--rd:.16s">
+      <a class="entry" href="https://www.finlens.app/blogs/vic-ai-alternatives">
+        <figure class="entry-img">
+          <svg viewBox="0 0 375 259" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="375" height="259" fill="#C8F3E5"/><path fill="#5ADEB7" d="M0 0h62v104H0zM250 0h62v52h-62zM312 52h63v207h-63zM62 207h125v52H62z"/><path fill="#8FE5CC" d="M62 0h188v52H62zM0 104h62v103H0zM187 207h125v52H187z"/><circle cx="110" cy="130" r="35" fill="#fff"/><circle cx="188" cy="130" r="35" fill="#fff"/><circle cx="266" cy="130" r="35" fill="#fff"/><use href="#g-bars" x="92" y="112" width="36" height="36" style="color:#0C0E13"/><use href="#i-mark-solid" x="168" y="110" width="40" height="40" style="color:#0C0E13"/><use href="#g-spark" x="248" y="112" width="36" height="36" style="color:#0C0E13"/></svg>
+        </figure>
+        <p class="entry-meta"><time datetime="2026-11-23">Nov 23, 2026</time><i></i><span>AI accounting</span></p>
+        <h3 class="entry-title">Vic.ai alternatives: pick by the job you need automated</h3>
+      </a>
+    </li>
+  </ul>
+  <div class="art-cta"><a class="btn btn--dark" href="https://www.finlens.app/blogs"><span>Read More</span><svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="faq" id="faq">
+  <div class="faq-side">
+    <p class="label">FAQs</p>
+    <h2 class="h3 split">Got questions? We've got answers.</h2>
+    <p class="body">Still need help? Contact our sales team.</p>
+    <a class="btn" href="https://cal.com/finlens/intro"><span>Book a Demo</span><svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+  </div>
+  <div class="faq-list">
+    <p class="faq-group">Getting started</p>
+    <details name="faq" open><summary>Does Finlens replace QuickBooks Online?<span class="pf-pm" aria-hidden="true"></span></summary><div class="faq-a"><p>No. Finlens connects to your existing QBO account and automates the work around it: reconciliation, close checklists, journal entries, reporting. Your clients stay in QBO, and so do you.</p></div></details>
+    <details name="faq"><summary>How long does setup take?<span class="pf-pm" aria-hidden="true"></span></summary><div class="faq-a"><p>Most firms are fully connected and running their first automated close within one business day. There's no migration, no data export, and no IT involvement required.</p></div></details>
+    <details name="faq"><summary>We manage 30+ clients. Can Finlens handle that?<span class="pf-pm" aria-hidden="true"></span></summary><div class="faq-a"><p>Yes. Finlens is built for multi-client firm management. You get a central dashboard showing close status across every client, with drill-down into individual workflows.</p></div></details>
+    <p class="faq-group">Customization</p>
+    <details name="faq"><summary>What if our close process is different from other firms?<span class="pf-pm" aria-hidden="true"></span></summary><div class="faq-a"><p>Finlens close checklists are fully customizable. You can build templates for different client types, service tiers, or industries, and apply them across your entire book of business.</p></div></details>
+    <details name="faq"><summary>Do we need to retrain our team?<span class="pf-pm" aria-hidden="true"></span></summary><div class="faq-a"><p>No. Finlens is designed to fit the way your team already works. Most staff are productive within a few hours of setup.</p></div></details>
+    <p class="faq-group">Security &amp; pricing</p>
+    <details name="faq"><summary>Is our client data secure?<span class="pf-pm" aria-hidden="true"></span></summary><div class="faq-a"><p>Finlens uses bank-grade encryption. Your client data is never shared, sold, or used to train AI models.</p></div></details>
+    <details name="faq"><summary>What does it cost?<span class="pf-pm" aria-hidden="true"></span></summary><div class="faq-a"><p>Pricing is based on the number of clients you manage. Ask us during your demo and we'll build a quote based on your firm's specific needs. No surprises.</p></div></details>
+  </div>
+</section>
+
+<!-- ============ CLOSING CTA ============ -->
+<section class="sock">
+  <div class="sock-copy">
+    <h2 class="h3 split">Ready to automate your finances?</h2>
+    <p class="body">Get started in minutes, no setup fees, no contracts.</p>
+  </div>
+  <div class="sock-blocks">
+    <i class="sb sb--a" aria-hidden="true"></i><i class="sb sb--b" aria-hidden="true"></i><i class="sb sb--c" aria-hidden="true"></i>
+    <a class="btn btn--xl" href="https://cal.com/finlens/intro"><span>Book a Demo</span><svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="foot-top">
+    <a class="foot-logo" href="#top" aria-label="Finlens home"><svg aria-hidden="true"><use href="#i-mark"/></svg></a>
+    <nav class="foot-nav" aria-label="Footer">
+      <div><p>Solutions</p><ul>
+        <li><a href="https://www.finlens.app/accountants">For Accountants</a></li>
+        <li><a href="https://www.finlens.app/founders">For Founders</a></li>
+        <li><a href="https://www.finlens.app/uses">Use cases</a></li>
+        <li><a href="#integrations">Integrations</a></li>
+      </ul></div>
+      <div><p>Features</p><ul>
+        <li><a href="https://www.finlens.app/features/stripe-revenue-recognition">Stripe Revenue Recognition</a></li>
+        <li><a href="https://www.finlens.app/features/prepaid-expense-automation">Prepaid Expense Automation</a></li>
+        <li><a href="https://www.finlens.app/features/deferred-revenue-automation">Deferred Revenue Automation</a></li>
+        <li><a href="https://www.finlens.app/features/fixed-asset-depreciation">Fixed Asset Depreciation</a></li>
+        <li><a href="https://www.finlens.app/features/multi-entity-consolidation">Multi Entity Consolidation</a></li>
+      </ul></div>
+      <div><p>Company</p><ul>
+        <li><a href="https://www.finlens.app/our-story">Our Story</a></li>
+        <li><a href="https://www.finlens.app/blogs">Off the Books</a></li>
+        <li><a href="https://www.finlens.app/accountants-pricing">Pricing for Accountants</a></li>
+        <li><a href="https://www.finlens.app/founders-pricing">Pricing for Founders</a></li>
+      </ul></div>
+      <div><p>Connect</p><ul>
+        <li><a href="mailto:support@finlens.app">Email</a></li>
+        <li><a href="https://www.linkedin.com/company/finlenshq/">LinkedIn</a></li>
+        <li><a href="https://x.com/finlenshq">X</a></li>
+        <li><a href="https://cal.com/finlens/intro">Book a Demo</a></li>
+      </ul></div>
+      <div class="foot-wide"><p>Resources</p><ul>
+        <li><a href="https://www.finlens.app/resources/quickbooks-automation">QuickBooks Automation</a></li>
+        <li><a href="https://www.finlens.app/resources/accrual-and-schedule-automation">Accrual and Schedule Automation</a></li>
+        <li><a href="https://www.finlens.app/resources/ai-accounting-for-cpa">AI Accounting for CPA</a></li>
+        <li><a href="https://www.finlens.app/resources/gaap-compliant">GAAP Compliant</a></li>
+        <li><a href="https://www.finlens.app/tools/month-end-close-checklist">Month-End Close Checklist</a></li>
+        <li><a href="https://www.finlens.app/guides">Guides</a></li>
+      </ul></div>
+    </nav>
+  </div>
+  <div class="foot-base">
+    <p>© 2026, Authlayer. All rights reserved.</p>
+    <ul>
+      <li><a href="https://www.finlens.app/privacy-policy">Privacy Policy</a></li>
+      <li><a href="https://www.finlens.app/terms-of-service">Terms &amp; Conditions</a></li>
+    </ul>
+    <a class="foot-yc" href="https://www.ycombinator.com/companies/finlens"><i class="yc" aria-hidden="true">Y</i>Backed by Y Combinator</a>
+  </div>
+</footer>
+
+<a class="m-cta" href="https://cal.com/finlens/intro">Book a Demo</a>
+
+<script src="main.js" defer></script>
+</body>
+</html>
